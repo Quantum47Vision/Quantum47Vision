@@ -1,4 +1,4 @@
-# Daniel Tanasescu
+# Quantum47Vision
 
 Software developer focused on Python, automation, data processing, and web applications.
 
