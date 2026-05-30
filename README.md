@@ -45,8 +45,8 @@ I am a self-taught developer currently transitioning into software development a
 
 ## 📫 How to Reach Me
 
-* Portfolio: danieltanasescu.dev
-* GitHub: github.com/Quantum47Vision
+* Portfolio: https://danieltanasescu.dev/
+* GitHub: https://github.com/Quantum47Vision
 
 ## 😄 Pronouns
 
