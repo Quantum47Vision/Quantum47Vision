@@ -18,6 +18,7 @@ I am a self-taught developer currently transitioning into software development a
 * Flask
 * SQL
 * Pandas & NumPy
+* Excel
 * HTML, CSS & JavaScript
 * Git & GitHub
 * Data Analysis & Visualization
